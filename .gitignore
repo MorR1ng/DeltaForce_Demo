@@ -1,0 +1,70 @@
+.vs
+/Library
+# /ProjectSettings
+/Temp
+/Assets/XLua/Gen
+/Assets/XLua/Gen.meta
+# Assets/StreamingAssets.meta
+# Assets/StreamingAssets/
+Assets/xLuaTest.meta
+Assets/xLuaTest/
+/*.csproj
+/*.sln
+.DS_Store
+*.o
+luajit
+buildvm
+minilua
+libluajit.so
+lj_vm.S
+
+# build/luajit-2.1.0b2/src/host/buildvm_arch.h
+# build/luajit-2.1.0b2/src/jit/vmdef.lua
+# build/luajit-2.1.0b2/src/lj_bcdef.h
+# build/luajit-2.1.0b2/src/lj_ffdef.h
+# build/luajit-2.1.0b2/src/lj_folddef.h
+# build/luajit-2.1.0b2/src/lj_libdef.h
+# build/luajit-2.1.0b2/src/lj_recdef.h
+# build/luajit-2.1.0b2/src/lua51.lib
+# build/luajit-2.1.0b2/src/luajit.exe
+# build/luajit-2.1.0b2/src/luajit.exp
+# build/luajit-2.1.0b2/src/luajit.lib
+/build/
+
+
+#
+#
+# Unity generated files
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Packages (如果你使用Package Manager)
+# /Packages/
+# /Assets/Packages/
+
+# 如果你的项目包含以下内容，可以取消注释
+# *.apk
+# *.aab
+# *.ipa
+# *.unitypackage
+
+# 内存分析文件
+*.mprof
+
+
